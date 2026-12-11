@@ -1,0 +1,67 @@
+[
+  {
+    "id": "101",
+    "text": "Title: Docker for Beginners\nSummary: Learn containers from scratch\nTopic: Development / DevOps\nLevel: Beginner\nDescription: Build, run and ship containers. Covers images, volumes, networks & Docker Compose.",
+    "metadata": {
+      "title": "Docker for Beginners",
+      "url": "https://example.udemy.com/course/docker-beginners/",
+      "category": "Development",
+      "subcategory": "DevOps",
+      "level": "Beginner",
+      "duration": null,
+      "language": null
+    }
+  },
+  {
+    "id": "102",
+    "text": "Title: Kubernetes in Practice\nSummary: Deploy and scale apps on Kubernetes\nTopic: Development / DevOps\nLevel: Intermediate\nDescription: Pods, deployments, services, ingress, Helm and monitoring.",
+    "metadata": {
+      "title": "Kubernetes in Practice",
+      "url": "https://example.udemy.com/course/k8s-practice/",
+      "category": "Development",
+      "subcategory": "DevOps",
+      "level": "Intermediate",
+      "duration": null,
+      "language": null
+    }
+  },
+  {
+    "id": "103",
+    "text": "Title: Python for Data Analysis\nSummary: Pandas, NumPy and visualization\nTopic: Development / Data Science\nLevel: Beginner\nDescription: Clean, transform and analyze data with pandas and matplotlib.",
+    "metadata": {
+      "title": "Python for Data Analysis",
+      "url": "https://example.udemy.com/course/python-data/",
+      "category": "Development",
+      "subcategory": "Data Science",
+      "level": "Beginner",
+      "duration": null,
+      "language": null
+    }
+  },
+  {
+    "id": "104",
+    "text": "Title: Azure Fundamentals AZ-900\nSummary: Cloud concepts and core Azure services\nTopic: IT & Software / Cloud\nLevel: Beginner\nDescription: Prepare for the AZ-900 exam: compute, storage, networking, security.",
+    "metadata": {
+      "title": "Azure Fundamentals AZ-900",
+      "url": "https://example.udemy.com/course/az-900/",
+      "category": "IT & Software",
+      "subcategory": "Cloud",
+      "level": "Beginner",
+      "duration": null,
+      "language": null
+    }
+  },
+  {
+    "id": "105",
+    "text": "Title: Building RAG Apps with LangChain\nSummary: Retrieval-augmented generation with open-source tools\nTopic: Development / AI\nLevel: Intermediate\nDescription: Embeddings, vector databases, chunking and prompt design for LLM apps.",
+    "metadata": {
+      "title": "Building RAG Apps with LangChain",
+      "url": "https://example.udemy.com/course/rag-langchain/",
+      "category": "Development",
+      "subcategory": "AI",
+      "level": "Intermediate",
+      "duration": null,
+      "language": null
+    }
+  }
+]

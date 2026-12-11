@@ -1,0 +1,72 @@
+[
+  {
+    "id": 101,
+    "title": "Docker for Beginners",
+    "headline": "Learn containers from scratch",
+    "description": "<p>Build, run and ship containers. Covers images, volumes, networks &amp; Docker Compose.</p>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "DevOps"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/docker-beginners/"
+  },
+  {
+    "id": 102,
+    "title": "Kubernetes in Practice",
+    "headline": "Deploy and scale apps on Kubernetes",
+    "description": "<p>Pods, deployments, services, ingress, Helm and monitoring.</p>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "DevOps"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/k8s-practice/"
+  },
+  {
+    "id": 103,
+    "title": "Python for Data Analysis",
+    "headline": "Pandas, NumPy and visualization",
+    "description": "<p>Clean, transform and analyze data with pandas and matplotlib.</p>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Data Science"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/python-data/"
+  },
+  {
+    "id": 104,
+    "title": "Azure Fundamentals AZ-900",
+    "headline": "Cloud concepts and core Azure services",
+    "description": "<p>Prepare for the AZ-900 exam: compute, storage, networking, security.</p>",
+    "primary_category": {
+      "title": "IT &amp; Software"
+    },
+    "primary_subcategory": {
+      "title": "Cloud"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/az-900/"
+  },
+  {
+    "id": 105,
+    "title": "Building RAG Apps with LangChain",
+    "headline": "Retrieval-augmented generation with open-source tools",
+    "description": "<p>Embeddings, vector databases, chunking and prompt design for LLM apps.</p>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "AI"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/rag-langchain/"
+  }
+]
