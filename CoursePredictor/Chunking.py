@@ -116,11 +116,11 @@ def build_chunks(courses: list[dict]) -> list[CourseChunk]:
 
 
 if __name__ == "__main__":
-    courses = load_from_json("C:\\Learn_Python\\Chuking\\sample_courses.json")   # or load_from_csv / load_from_udemy_api
+    courses = load_from_json(".\\CourseData\\sample_courses.json")   # or load_from_csv / load_from_udemy_api
     chunks = build_chunks(courses)
     print(f"{len(courses)} courses -> {len(chunks)} chunks")
     if chunks:
         print(chunks[0].text)
-    Path("C:\\Learn_Python\\Chuking\\chunks.json").write_text(
+    Path(".\\ChunksData\\CourseChunks.json").write_text(
         json.dumps([asdict(c) for c in chunks], indent=2), encoding="utf-8"
     )

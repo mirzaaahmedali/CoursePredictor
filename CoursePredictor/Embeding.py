@@ -18,7 +18,7 @@ MODEL_NAME = "BAAI/bge-small-en-v1.5"   # small, runs fine on CPU, 384 dimension
 VECTOR_SIZE = 384
 
 # ---------- 1. Load chunks ----------
-chunks = json.loads(Path("C:\\Learn_Python\\Chuking\\chunks.json").read_text(encoding="utf-8"))
+chunks = json.loads(Path(".\\ChunksData\\CourseChunks.json").read_text(encoding="utf-8"))
 print(f"Loaded {len(chunks)} chunks")
 
 # ---------- 2. Embed ----------
@@ -28,7 +28,7 @@ vectors = model.encode(texts, normalize_embeddings=True, show_progress_bar=True)
 
 # ---------- 3. Store in Qdrant ----------
 # Local mode: saves to a folder, no server needed. (Use ":memory:" for a throwaway test.)
-client = QdrantClient(path="qdrant_data")
+client = QdrantClient(path="c:\\qdrant_data")
 
 if client.collection_exists(COLLECTION):
     client.delete_collection(COLLECTION)
