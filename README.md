@@ -1,2 +1,57 @@
 # AIML
 
+This repository contains small AI/ML demos, including a course-catalog pipeline
+that prepares course data for semantic search.
+
+## Course predictor: chunking and embedding
+
+Run the scripts in order: **chunk the course catalog first, then embed and store
+the chunks**.
+
+### Requirements
+
+- Python 3.10 or later
+- `qdrant-client` and `sentence-transformers`
+
+Install the pipeline dependencies:
+
+```powershell
+python -m pip install qdrant-client sentence-transformers
+```
+
+### Run the pipeline
+
+Open a terminal in the `CoursePredictor` directory:
+
+```powershell
+cd CoursePredictor
+```
+
+1. Run the chunking script. It reads `CourseData/sample_courses.json`, cleans
+   and combines each course's fields into a text chunk, then writes
+   `ChunksData/CourseChunks.json`.
+
+   ```powershell
+   python Chunking.py
+   ```
+
+2. After chunking completes, run the embedding script. It reads
+   `ChunksData/CourseChunks.json`, generates vectors with
+   `BAAI/bge-small-en-v1.5`, stores them in the local Qdrant collection named
+   `courses`, and runs sample searches.
+
+   ```powershell
+   python Embeding.py
+   ```
+
+The embedding model is downloaded the first time it is used. Qdrant data is
+stored locally at `C:\qdrant_data`. Each embedding run recreates the `courses`
+collection, replacing its existing contents.
+
+To use a different catalog, update the input path in `Chunking.py`. Always
+rerun chunking before embedding after changing the catalog.
+
+## Other demos
+
+`ChromaDB/LearnChroma.py` is a separate ChromaDB example. It demonstrates adding,
+querying, updating, and deleting documents in a local collection.
