@@ -41,7 +41,7 @@ class OfflineEmbedding(EmbeddingFunction):
 
 
 # Step 1: Create a persistent local client (data is saved in ./chroma_data)
-client = chromadb.PersistentClient(path="./chroma_data")
+client = chromadb.PersistentClient(path="d:\\chroma_data")
 print("1. Client created")
 
 # Step 2: Create (or fetch) a collection
