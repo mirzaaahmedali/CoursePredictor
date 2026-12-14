@@ -17,6 +17,14 @@ Install the pipeline dependencies:
 
 ```powershell
 python -m pip install qdrant-client sentence-transformers
+pip install fastapi uvicorn "psycopg[binary]"
+ uvicorn api:app --host 127.0.0.1 --reload
+
+Install the driver with `pip install "psycopg[binary]"`, 
+set SUPABASE_DB_PASSWORD in enviornment variable as svTX4QIOpbrrlYNa , then run:
+    python FetchEmployeeData.py
+
+open http://127.0.0.1:8000/docs
 ```
 
 ### Run the pipeline
