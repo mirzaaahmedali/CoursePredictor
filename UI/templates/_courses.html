@@ -1,0 +1,9 @@
+{# Fragment: predicted courses for one employee. Loaded into a result card by static/predict.js. #}
+{% from "_node.html" import node %}
+{% if error %}
+  <div class="flash error" role="alert">{{ error }}</div>
+{% elif courses %}
+  <ol class="results">{% for c in courses %}<li>{{ node(c) }}</li>{% endfor %}</ol>
+{% else %}
+  <p class="empty">No courses predicted for these skills.</p>
+{% endif %}
