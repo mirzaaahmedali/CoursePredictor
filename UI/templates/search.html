@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% from "_node.html" import node %}
+{% block title %}Search employees{% endblock %}
+{% block content %}
+<h1>Search employees</h1>
+<form class="search" method="get" action="{{ url_for('search') }}" role="search">
+  <input type="search" name="name" value="{{ name }}" placeholder="Employee name, e.g. Aditya" autofocus required aria-label="Employee name">
+  <button type="submit" class="primary">Search</button>
+</form>
+
+{% if error %}<div class="flash error" role="alert">{{ error }}</div>{% endif %}
+
+{% if employees is not none %}
+  {% if employees %}
+    <p class="muted">{{ employees|length }} result{{ '' if employees|length == 1 else 's' }}</p>
+    {% for e in employees %}
+    <article class="card">
+      <h2>{{ e.title }}</h2>
+      {% for s in e.sections %}
+        <section>
+          {% if s.title %}<h3>{{ s.title }}</h3>{% endif %}
+          {{ node(s.node) }}
+        </section>
+      {% endfor %}
+
+      <section class="predicted"{% if e.skills %} data-url="{{ url_for('courses', skill=e.skills) }}"{% endif %}>
+        <h3>Predicted courses</h3>
+        <div class="slot" aria-live="polite">
+          {% if e.skills %}
+            <button type="button" class="primary predict">Predict Course</button>
+          {% else %}
+            <p class="empty">No tech skills found for this employee, so no courses can be predicted.</p>
+          {% endif %}
+        </div>
+      </section>
+    </article>
+    {% endfor %}
+    <script src="{{ url_for('static', filename='predict.js') }}"></script>
+  {% else %}
+    <p class="empty">No employees found for “{{ name }}”.</p>
+  {% endif %}
+{% endif %}
+{% endblock %}

@@ -1,0 +1,10 @@
+{# Draws one node made by render.to_node(). Recursive, so nested JSON of any shape works. #}
+{% macro node(n) -%}
+  {%- if n.type == "scalar" -%}{{ n.text }}
+  {%- elif n.type == "empty" -%}<span class="muted">&mdash;</span>
+  {%- elif n.type == "chips" -%}<span class="chips">{% for i in n["items"] %}<span class="chip">{{ i }}</span>{% endfor %}</span>
+  {%- elif n.type == "kv" -%}<dl class="kv">{% for label, child in n["items"] %}<dt>{{ label }}</dt><dd>{{ node(child) }}</dd>{% endfor %}</dl>
+  {%- elif n.type == "table" -%}<div class="table-wrap"><table><thead><tr>{% for c in n.cols %}<th>{{ c }}</th>{% endfor %}</tr></thead><tbody>{% for row in n.rows %}<tr>{% for cell in row %}<td>{{ node(cell) }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+  {%- elif n.type == "list" -%}<ul>{% for child in n["items"] %}<li>{{ node(child) }}</li>{% endfor %}</ul>
+  {%- endif -%}
+{%- endmacro %}
