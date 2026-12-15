@@ -8,13 +8,20 @@ class ApiError(Exception):
     """Something went wrong calling the API. The message is safe to show to the user."""
 
 
-def _post(endpoint: str, payload):
+def _request(method: str, endpoint: str, *, payload=None, params=None):
     url = f"{config.API_BASE_URL.rstrip('/')}/{endpoint.lstrip('/')}"
     headers = {}
     if config.API_KEY:
         headers[config.API_KEY_HEADER] = config.API_KEY
     try:
-        resp = requests.post(url, json=payload, headers=headers, timeout=config.API_TIMEOUT)
+        resp = requests.request(
+            method,
+            url,
+            json=payload,
+            params=params,
+            headers=headers,
+            timeout=config.API_TIMEOUT,
+        )
     except requests.ConnectionError:
         raise ApiError(f"Cannot reach the API at {url}. Is it running?")
     except requests.Timeout:
@@ -29,11 +36,19 @@ def _post(endpoint: str, payload):
         raise ApiError("The API answered, but not with valid JSON.")
 
 
+def _get(endpoint: str, params):
+    return _request("GET", endpoint, params=params)
+
+
+def _post(endpoint: str, payload):
+    return _request("POST", endpoint, payload=payload)
+
+
 def search_employee(name: str):
-    """POST {"name": "Aditya"} -> list of employees."""
-    return _post(config.SEARCH_ENDPOINT, {"name": name})
+    """GET /employees/search?name=Aditya -> list of employees."""
+    return _get(config.SEARCH_ENDPOINT, {"name": name})
 
 
 def predict_courses(skills: list[str]):
-    """POST ["SQL", "python"] -> list of courses."""
-    return _post(config.PREDICT_ENDPOINT, skills)
+    """POST {"queries": ["SQL", "python"]} -> scored course matches."""
+    return _post(config.PREDICT_ENDPOINT, {"queries": skills})

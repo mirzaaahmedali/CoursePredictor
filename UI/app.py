@@ -34,7 +34,7 @@ def search():
 
 @app.get("/courses")
 def courses():
-    """HTML fragment with the predicted courses for ?skill=SQL&skill=python (called by static/predict.js)."""
+    """Render matches for ?skill=SQL&skill=python using the course prediction API."""
     skills = render.clean_skills(request.args.getlist("skill"))
     if not skills:
         return render_template("_courses.html", error="No tech skills to predict from."), 400

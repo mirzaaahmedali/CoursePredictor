@@ -1,23 +1,289 @@
 [
   {
     "id": 101,
-    "title": "Docker for Beginners",
-    "headline": "Learn containers from scratch",
-    "description": "<p>Build, run and ship containers. Covers images, volumes, networks &amp; Docker Compose.</p>",
+    "title": "C# Fundamentals for Beginners",
+    "headline": "Write console apps in C#",
+    "description": "<p>C# Fundamentals for Beginners is a beginner-level course covering C#, .NET Basics and OOP. Recommended for Junior .NET Developer.</p><ul><li>Write console apps in C#</li><li>Apply OOP principles</li><li>Use collections and LINQ basics</li></ul>",
     "primary_category": {
       "title": "Development"
     },
     "primary_subcategory": {
-      "title": "DevOps"
+      "title": "Programming Languages"
     },
     "instructional_level": "Beginner",
-    "url": "https://example.udemy.com/course/docker-beginners/"
+    "url": "https://example.udemy.com/course/c-fundamentals-for-beginners/"
   },
   {
     "id": 102,
-    "title": "Kubernetes in Practice",
-    "headline": "Deploy and scale apps on Kubernetes",
-    "description": "<p>Pods, deployments, services, ingress, Helm and monitoring.</p>",
+    "title": "Advanced C# and .NET 8 Features",
+    "headline": "Use records, pattern matching and primary constructors",
+    "description": "<p>Advanced C# and .NET 8 Features is a advanced-level course covering C#, .NET 8, Async Programming and LINQ. Recommended for Senior .NET Developer, .NET Developer.</p><ul><li>Use records, pattern matching and primary constructors</li><li>Write high-performance async code</li><li>Master LINQ and expression trees</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Programming Languages"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/advanced-c-and-net-8-features/"
+  },
+  {
+    "id": 103,
+    "title": "ASP.NET Core Web API - Complete Guide",
+    "headline": "Build RESTful APIs",
+    "description": "<p>ASP.NET Core Web API - Complete Guide is a intermediate-level course covering ASP.NET Core, REST API, Entity Framework Core and Dependency Injection. Recommended for .NET Developer, Senior .NET Developer.</p><ul><li>Build RESTful APIs</li><li>Implement auth with JWT</li><li>Use EF Core with SQL Server</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Web Development"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/asp-net-core-web-api-complete-guide/"
+  },
+  {
+    "id": 104,
+    "title": "Entity Framework Core Deep Dive",
+    "headline": "Model complex relationships",
+    "description": "<p>Entity Framework Core Deep Dive is a intermediate-level course covering Entity Framework Core, SQL Server and LINQ. Recommended for .NET Developer, Senior .NET Developer.</p><ul><li>Model complex relationships</li><li>Optimize queries</li><li>Handle migrations in CI/CD</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Database Design & Development"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/entity-framework-core-deep-dive/"
+  },
+  {
+    "id": 105,
+    "title": "Clean Architecture with .NET",
+    "headline": "Structure solutions in layers",
+    "description": "<p>Clean Architecture with .NET is a advanced-level course covering Clean Architecture, CQRS, MediatR and Domain-Driven Design. Recommended for Senior .NET Developer, Solution Architect.</p><ul><li>Structure solutions in layers</li><li>Apply CQRS with MediatR</li><li>Write testable domain logic</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Architecture"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/clean-architecture-with-net/"
+  },
+  {
+    "id": 106,
+    "title": "Microservices with .NET and Docker",
+    "headline": "Design microservices boundaries",
+    "description": "<p>Microservices with .NET and Docker is a advanced-level course covering Microservices, Docker, RabbitMQ, API Gateway and ASP.NET Core. Recommended for Senior .NET Developer, Solution Architect.</p><ul><li>Design microservices boundaries</li><li>Containerize .NET services</li><li>Use async messaging</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Architecture"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/microservices-with-net-and-docker/"
+  },
+  {
+    "id": 107,
+    "title": "gRPC and SignalR in .NET",
+    "headline": "Build gRPC services",
+    "description": "<p>gRPC and SignalR in .NET is a intermediate-level course covering gRPC, SignalR and ASP.NET Core. Recommended for .NET Developer.</p><ul><li>Build gRPC services</li><li>Real-time apps with SignalR</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Web Development"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/grpc-and-signalr-in-net/"
+  },
+  {
+    "id": 108,
+    "title": "Unit Testing in .NET with xUnit and Moq",
+    "headline": "Write maintainable unit tests",
+    "description": "<p>Unit Testing in .NET with xUnit and Moq is a intermediate-level course covering Unit Testing, xUnit, Moq and TDD. Recommended for .NET Developer, QA Engineer.</p><ul><li>Write maintainable unit tests</li><li>Mock dependencies</li><li>Practice TDD</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Testing"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/unit-testing-in-net-with-xunit-and-moq/"
+  },
+  {
+    "id": 109,
+    "title": "Design Patterns in C#",
+    "headline": "Apply GoF patterns",
+    "description": "<p>Design Patterns in C# is a intermediate-level course covering Design Patterns, SOLID and C#. Recommended for .NET Developer, Senior .NET Developer.</p><ul><li>Apply GoF patterns</li><li>Refactor to SOLID</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Architecture"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/design-patterns-in-c/"
+  },
+  {
+    "id": 110,
+    "title": "Blazor Full Stack Development",
+    "headline": "Build Blazor Server and WASM apps",
+    "description": "<p>Blazor Full Stack Development is a intermediate-level course covering Blazor, C#, ASP.NET Core and HTML/CSS. Recommended for .NET Developer, Full Stack Developer.</p><ul><li>Build Blazor Server and WASM apps</li><li>Component design and state management</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Web Development"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/blazor-full-stack-development/"
+  },
+  {
+    "id": 111,
+    "title": "Performance Tuning and Profiling .NET Applications",
+    "headline": "Find memory leaks",
+    "description": "<p>Performance Tuning and Profiling .NET Applications is a advanced-level course covering Performance Tuning, Profiling, .NET 8 and Memory Management. Recommended for Senior .NET Developer.</p><ul><li>Find memory leaks</li><li>Use dotnet-trace and BenchmarkDotNet</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Programming Languages"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/performance-tuning-and-profiling-net-applications/"
+  },
+  {
+    "id": 112,
+    "title": "Microsoft Azure Fundamentals AZ-900 Exam Prep",
+    "headline": "Understand cloud models and prepare for AZ-900",
+    "description": "<p>Microsoft Azure Fundamentals AZ-900 Exam Prep is a beginner-level course covering Azure Basics and Cloud Concepts. Recommended for Cloud Engineer, .NET Developer, Business Analyst. Prepares you for the AZ-900 certification exam.</p><ul><li>Understand cloud models</li><li>Know core Azure services</li><li>Pass AZ-900</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/microsoft-azure-fundamentals-az-900-exam-prep/"
+  },
+  {
+    "id": 113,
+    "title": "Developing Solutions for Microsoft Azure AZ-204",
+    "headline": "Build Azure compute solutions and prepare for AZ-204",
+    "description": "<p>Developing Solutions for Microsoft Azure AZ-204 is a intermediate-level course covering Azure App Service, Azure Functions, Azure Storage, Azure Key Vault and Cosmos DB. Recommended for .NET Developer, Senior .NET Developer. Prepares you for the AZ-204 certification exam.</p><ul><li>Build Azure compute solutions</li><li>Secure apps with Key Vault</li><li>Pass AZ-204</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/developing-solutions-for-microsoft-azure-az-204/"
+  },
+  {
+    "id": 114,
+    "title": "Azure Administrator AZ-104 Exam Prep",
+    "headline": "Manage Azure identities and prepare for AZ-104",
+    "description": "<p>Azure Administrator AZ-104 Exam Prep is a intermediate-level course covering Azure Administration, Azure Networking, Azure Identity and Azure Monitor. Recommended for Cloud Engineer, DevOps Engineer. Prepares you for the AZ-104 certification exam.</p><ul><li>Manage Azure identities</li><li>Configure virtual networks</li><li>Pass AZ-104</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/azure-administrator-az-104-exam-prep/"
+  },
+  {
+    "id": 115,
+    "title": "Azure Solutions Architect Expert AZ-305",
+    "headline": "Design resilient Azure solutions and prepare for AZ-305",
+    "description": "<p>Azure Solutions Architect Expert AZ-305 is a advanced-level course covering Azure Architecture, Solution Design, Azure Networking and Cloud Security. Recommended for Solution Architect. Prepares you for the AZ-305 certification exam.</p><ul><li>Design resilient Azure solutions</li><li>Governance and cost design</li><li>Pass AZ-305</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/azure-solutions-architect-expert-az-305/"
+  },
+  {
+    "id": 116,
+    "title": "DevOps Engineer Expert AZ-400 Exam Prep",
+    "headline": "Build Azure Pipelines and prepare for AZ-400",
+    "description": "<p>DevOps Engineer Expert AZ-400 Exam Prep is a advanced-level course covering Azure DevOps, CI/CD, Infrastructure as Code and Release Management. Recommended for DevOps Engineer. Prepares you for the AZ-400 certification exam.</p><ul><li>Build Azure Pipelines</li><li>Implement IaC</li><li>Pass AZ-400</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/devops-engineer-expert-az-400-exam-prep/"
+  },
+  {
+    "id": 117,
+    "title": "Azure Data Fundamentals DP-900",
+    "headline": "Understand data workloads and prepare for DP-900",
+    "description": "<p>Azure Data Fundamentals DP-900 is a beginner-level course covering Azure Data Services, Relational Data and Data Concepts. Recommended for Data Engineer, Business Analyst. Prepares you for the DP-900 certification exam.</p><ul><li>Understand data workloads</li><li>Pass DP-900</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/azure-data-fundamentals-dp-900/"
+  },
+  {
+    "id": 118,
+    "title": "AWS Certified Cloud Practitioner CLF-C02",
+    "headline": "Understand AWS core services and prepare for AWS CLF-C02",
+    "description": "<p>AWS Certified Cloud Practitioner CLF-C02 is a beginner-level course covering AWS Basics and Cloud Concepts. Recommended for Cloud Engineer, Business Analyst. Prepares you for the AWS CLF-C02 certification exam.</p><ul><li>Understand AWS core services</li><li>Pass CLF-C02</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/aws-certified-cloud-practitioner-clf-c02/"
+  },
+  {
+    "id": 119,
+    "title": "AWS Certified Solutions Architect Associate SAA-C03",
+    "headline": "Design resilient AWS architectures and prepare for AWS SAA-C03",
+    "description": "<p>AWS Certified Solutions Architect Associate SAA-C03 is a intermediate-level course covering AWS Architecture, VPC, S3, EC2 and IAM. Recommended for Cloud Engineer, Solution Architect. Prepares you for the AWS SAA-C03 certification exam.</p><ul><li>Design resilient AWS architectures</li><li>Pass SAA-C03</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/aws-certified-solutions-architect-associate-saa-c03/"
+  },
+  {
+    "id": 120,
+    "title": "Azure Functions and Serverless Patterns",
+    "headline": "Build event-driven apps",
+    "description": "<p>Azure Functions and Serverless Patterns is a intermediate-level course covering Azure Functions, Serverless, Event-Driven Architecture and Durable Functions. Recommended for .NET Developer, Senior .NET Developer.</p><ul><li>Build event-driven apps</li><li>Orchestrate with Durable Functions</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "Cloud Computing"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/azure-functions-and-serverless-patterns/"
+  },
+  {
+    "id": 121,
+    "title": "Docker and Kubernetes: The Practical Guide",
+    "headline": "Containerize apps",
+    "description": "<p>Docker and Kubernetes: The Practical Guide is a intermediate-level course covering Docker, Kubernetes, Containers and Helm. Recommended for DevOps Engineer, Cloud Engineer, Senior .NET Developer.</p><ul><li>Containerize apps</li><li>Deploy to Kubernetes</li><li>Use Helm charts</li></ul>",
     "primary_category": {
       "title": "Development"
     },
@@ -25,48 +291,566 @@
       "title": "DevOps"
     },
     "instructional_level": "Intermediate",
-    "url": "https://example.udemy.com/course/k8s-practice/"
+    "url": "https://example.udemy.com/course/docker-and-kubernetes-the-practical-guide/"
   },
   {
-    "id": 103,
-    "title": "Python for Data Analysis",
-    "headline": "Pandas, NumPy and visualization",
-    "description": "<p>Clean, transform and analyze data with pandas and matplotlib.</p>",
+    "id": 122,
+    "title": "Certified Kubernetes Administrator CKA Prep",
+    "headline": "Install and manage clusters and prepare for CKA",
+    "description": "<p>Certified Kubernetes Administrator CKA Prep is a advanced-level course covering Kubernetes, Cluster Administration and Container Networking. Recommended for DevOps Engineer, Cloud Engineer. Prepares you for the CKA certification exam.</p><ul><li>Install and manage clusters</li><li>Troubleshoot workloads</li><li>Pass CKA</li></ul>",
     "primary_category": {
-      "title": "Development"
+      "title": "IT & Software"
     },
     "primary_subcategory": {
-      "title": "Data Science"
+      "title": "IT Certifications"
     },
-    "instructional_level": "Beginner",
-    "url": "https://example.udemy.com/course/python-data/"
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/certified-kubernetes-administrator-cka-prep/"
   },
   {
-    "id": 104,
-    "title": "Azure Fundamentals AZ-900",
-    "headline": "Cloud concepts and core Azure services",
-    "description": "<p>Prepare for the AZ-900 exam: compute, storage, networking, security.</p>",
+    "id": 123,
+    "title": "Terraform for Azure and AWS",
+    "headline": "Write reusable modules and prepare for HashiCorp Terraform Associate",
+    "description": "<p>Terraform for Azure and AWS is a intermediate-level course covering Terraform, Infrastructure as Code, Azure Basics and AWS Basics. Recommended for DevOps Engineer, Cloud Engineer. Prepares you for the HashiCorp Terraform Associate certification exam.</p><ul><li>Write reusable modules</li><li>Manage state securely</li></ul>",
     "primary_category": {
-      "title": "IT &amp; Software"
+      "title": "IT & Software"
     },
     "primary_subcategory": {
-      "title": "Cloud"
-    },
-    "instructional_level": "Beginner",
-    "url": "https://example.udemy.com/course/az-900/"
-  },
-  {
-    "id": 105,
-    "title": "Building RAG Apps with LangChain",
-    "headline": "Retrieval-augmented generation with open-source tools",
-    "description": "<p>Embeddings, vector databases, chunking and prompt design for LLM apps.</p>",
-    "primary_category": {
-      "title": "Development"
-    },
-    "primary_subcategory": {
-      "title": "AI"
+      "title": "IT Certifications"
     },
     "instructional_level": "Intermediate",
-    "url": "https://example.udemy.com/course/rag-langchain/"
+    "url": "https://example.udemy.com/course/terraform-for-azure-and-aws/"
+  },
+  {
+    "id": 124,
+    "title": "GitHub Actions CI/CD for .NET",
+    "headline": "Build and test pipelines",
+    "description": "<p>GitHub Actions CI/CD for .NET is a intermediate-level course covering GitHub Actions, CI/CD and Git. Recommended for .NET Developer, DevOps Engineer.</p><ul><li>Build and test pipelines</li><li>Deploy to Azure</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "DevOps"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/github-actions-ci-cd-for-net/"
+  },
+  {
+    "id": 125,
+    "title": "Git and GitHub Essentials",
+    "headline": "Branching and merging",
+    "description": "<p>Git and GitHub Essentials is a beginner-level course covering Git and Version Control. Recommended for Junior .NET Developer, QA Engineer, Data Scientist.</p><ul><li>Branching and merging</li><li>Pull request workflows</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "DevOps"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/git-and-github-essentials/"
+  },
+  {
+    "id": 126,
+    "title": "Linux Command Line Bootcamp",
+    "headline": "Navigate Linux",
+    "description": "<p>Linux Command Line Bootcamp is a beginner-level course covering Linux Basics and Shell Scripting. Recommended for DevOps Engineer, Cloud Engineer.</p><ul><li>Navigate Linux</li><li>Write shell scripts</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "DevOps"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/linux-command-line-bootcamp/"
+  },
+  {
+    "id": 127,
+    "title": "Python for Data Science and AI - Beginner",
+    "headline": "Write Python programs",
+    "description": "<p>Python for Data Science and AI - Beginner is a beginner-level course covering Python, Pandas and NumPy. Recommended for Data Scientist, Data Engineer, .NET Developer.</p><ul><li>Write Python programs</li><li>Analyze data with Pandas</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Machine Learning"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/python-for-data-science-and-ai-beginner/"
+  },
+  {
+    "id": 128,
+    "title": "Machine Learning A-Z with Python",
+    "headline": "Train regression and classification models",
+    "description": "<p>Machine Learning A-Z with Python is a intermediate-level course covering Machine Learning, scikit-learn, Python and Model Evaluation. Recommended for Data Scientist.</p><ul><li>Train regression and classification models</li><li>Evaluate and tune models</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Machine Learning"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/machine-learning-a-z-with-python/"
+  },
+  {
+    "id": 129,
+    "title": "Deep Learning with PyTorch",
+    "headline": "Build neural networks",
+    "description": "<p>Deep Learning with PyTorch is a advanced-level course covering Deep Learning, PyTorch and Neural Networks. Recommended for Data Scientist, ML Engineer.</p><ul><li>Build neural networks</li><li>Train CNNs and transformers</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Machine Learning"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/deep-learning-with-pytorch/"
+  },
+  {
+    "id": 130,
+    "title": "Generative AI and LLMs for Developers",
+    "headline": "Call LLM APIs",
+    "description": "<p>Generative AI and LLMs for Developers is a intermediate-level course covering Generative AI, LLMs, Prompt Engineering and OpenAI API. Recommended for .NET Developer, Senior .NET Developer, Solution Architect.</p><ul><li>Call LLM APIs</li><li>Design effective prompts</li><li>Understand LLM limits</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Generative AI"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/generative-ai-and-llms-for-developers/"
+  },
+  {
+    "id": 131,
+    "title": "Building RAG Applications with Embeddings and Vector Databases",
+    "headline": "Chunk and embed documents",
+    "description": "<p>Building RAG Applications with Embeddings and Vector Databases is a intermediate-level course covering RAG, Embeddings, Vector Databases, Chunking and LLMs. Recommended for .NET Developer, Senior .NET Developer, ML Engineer.</p><ul><li>Chunk and embed documents</li><li>Query vector stores</li><li>Build a grounded Q&amp;A app</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Generative AI"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/building-rag-applications-with-embeddings-and-vector-databases/"
+  },
+  {
+    "id": 132,
+    "title": "Semantic Kernel and Azure OpenAI for .NET Developers",
+    "headline": "Build AI copilots in C#",
+    "description": "<p>Semantic Kernel and Azure OpenAI for .NET Developers is a intermediate-level course covering Semantic Kernel, Azure OpenAI, C# and LLMs. Recommended for .NET Developer, Senior .NET Developer.</p><ul><li>Build AI copilots in C#</li><li>Use plugins and planners</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Generative AI"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/semantic-kernel-and-azure-openai-for-net-developers/"
+  },
+  {
+    "id": 133,
+    "title": "Azure AI Fundamentals AI-900 Exam Prep",
+    "headline": "Understand AI workloads and prepare for AI-900",
+    "description": "<p>Azure AI Fundamentals AI-900 Exam Prep is a beginner-level course covering AI Concepts and Azure AI Services. Recommended for .NET Developer, Business Analyst, Product Owner. Prepares you for the AI-900 certification exam.</p><ul><li>Understand AI workloads</li><li>Pass AI-900</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/azure-ai-fundamentals-ai-900-exam-prep/"
+  },
+  {
+    "id": 134,
+    "title": "Azure AI Engineer Associate AI-102 Exam Prep",
+    "headline": "Implement Azure AI solutions and prepare for AI-102",
+    "description": "<p>Azure AI Engineer Associate AI-102 Exam Prep is a intermediate-level course covering Azure AI Services, Azure OpenAI, Cognitive Search and Computer Vision. Recommended for Senior .NET Developer, ML Engineer. Prepares you for the AI-102 certification exam.</p><ul><li>Implement Azure AI solutions</li><li>Pass AI-102</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/azure-ai-engineer-associate-ai-102-exam-prep/"
+  },
+  {
+    "id": 135,
+    "title": "MLOps: Deploying and Monitoring ML Models",
+    "headline": "Package models",
+    "description": "<p>MLOps: Deploying and Monitoring ML Models is a advanced-level course covering MLOps, Docker, CI/CD and Model Monitoring. Recommended for ML Engineer, DevOps Engineer.</p><ul><li>Package models</li><li>Automate retraining pipelines</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Machine Learning"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/mlops-deploying-and-monitoring-ml-models/"
+  },
+  {
+    "id": 136,
+    "title": "Prompt Engineering Masterclass",
+    "headline": "Craft effective prompts",
+    "description": "<p>Prompt Engineering Masterclass is a beginner-level course covering Prompt Engineering and Generative AI. Recommended for Business Analyst, Product Owner, Engineering Manager.</p><ul><li>Craft effective prompts</li><li>Use few-shot and chain-of-thought</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Generative AI"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/prompt-engineering-masterclass/"
+  },
+  {
+    "id": 137,
+    "title": "SQL Bootcamp: From Zero to Hero",
+    "headline": "Write joins and aggregates",
+    "description": "<p>SQL Bootcamp: From Zero to Hero is a beginner-level course covering SQL and Relational Databases. Recommended for Junior .NET Developer, Data Engineer, Business Analyst.</p><ul><li>Write joins and aggregates</li><li>Design normalized schemas</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Database Design & Development"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/sql-bootcamp-from-zero-to-hero/"
+  },
+  {
+    "id": 138,
+    "title": "Advanced SQL Server Performance Tuning",
+    "headline": "Read execution plans",
+    "description": "<p>Advanced SQL Server Performance Tuning is a advanced-level course covering SQL Server, Query Optimization and Indexing. Recommended for Senior .NET Developer, Data Engineer.</p><ul><li>Read execution plans</li><li>Design indexes</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Database Design & Development"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/advanced-sql-server-performance-tuning/"
+  },
+  {
+    "id": 139,
+    "title": "Data Engineering on Azure DP-203 Exam Prep",
+    "headline": "Build ETL pipelines and prepare for DP-203",
+    "description": "<p>Data Engineering on Azure DP-203 Exam Prep is a advanced-level course covering Azure Data Factory, Azure Synapse, Data Pipelines and Databricks. Recommended for Data Engineer. Prepares you for the DP-203 certification exam.</p><ul><li>Build ETL pipelines</li><li>Pass DP-203</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/data-engineering-on-azure-dp-203-exam-prep/"
+  },
+  {
+    "id": 140,
+    "title": "Apache Spark and Databricks Essentials",
+    "headline": "Process big data",
+    "description": "<p>Apache Spark and Databricks Essentials is a intermediate-level course covering Apache Spark, Databricks and PySpark. Recommended for Data Engineer, Data Scientist.</p><ul><li>Process big data</li><li>Optimize Spark jobs</li></ul>",
+    "primary_category": {
+      "title": "Data Science"
+    },
+    "primary_subcategory": {
+      "title": "Data Engineering"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/apache-spark-and-databricks-essentials/"
+  },
+  {
+    "id": 141,
+    "title": "Power BI Data Analyst PL-300 Exam Prep",
+    "headline": "Build dashboards and prepare for PL-300",
+    "description": "<p>Power BI Data Analyst PL-300 Exam Prep is a intermediate-level course covering Power BI, DAX, Data Modeling and Data Visualization. Recommended for Business Analyst, Data Engineer. Prepares you for the PL-300 certification exam.</p><ul><li>Build dashboards</li><li>Write DAX</li><li>Pass PL-300</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/power-bi-data-analyst-pl-300-exam-prep/"
+  },
+  {
+    "id": 142,
+    "title": "MongoDB and Cosmos DB for Developers",
+    "headline": "Model document data",
+    "description": "<p>MongoDB and Cosmos DB for Developers is a intermediate-level course covering MongoDB, Cosmos DB and NoSQL. Recommended for .NET Developer, Data Engineer.</p><ul><li>Model document data</li><li>Query NoSQL stores</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Database Design & Development"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/mongodb-and-cosmos-db-for-developers/"
+  },
+  {
+    "id": 143,
+    "title": "Modern JavaScript and TypeScript",
+    "headline": "Write modern ES6+ code",
+    "description": "<p>Modern JavaScript and TypeScript is a beginner-level course covering JavaScript, TypeScript and HTML/CSS. Recommended for Frontend Developer, Full Stack Developer, .NET Developer.</p><ul><li>Write modern ES6+ code</li><li>Use TypeScript types</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Web Development"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/modern-javascript-and-typescript/"
+  },
+  {
+    "id": 144,
+    "title": "React - The Complete Guide",
+    "headline": "Build SPAs with React",
+    "description": "<p>React - The Complete Guide is a intermediate-level course covering React, JavaScript, State Management and Hooks. Recommended for Frontend Developer, Full Stack Developer.</p><ul><li>Build SPAs with React</li><li>Manage state with hooks and Redux</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Web Development"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/react-the-complete-guide/"
+  },
+  {
+    "id": 145,
+    "title": "Angular Complete Guide",
+    "headline": "Build Angular apps",
+    "description": "<p>Angular Complete Guide is a intermediate-level course covering Angular, TypeScript and RxJS. Recommended for Frontend Developer, Full Stack Developer.</p><ul><li>Build Angular apps</li><li>Use RxJS effectively</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Web Development"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/angular-complete-guide/"
+  },
+  {
+    "id": 146,
+    "title": "Web Accessibility and UX Fundamentals",
+    "headline": "Apply WCAG",
+    "description": "<p>Web Accessibility and UX Fundamentals is a beginner-level course covering Accessibility, UX Basics and HTML/CSS. Recommended for Frontend Developer, Product Owner.</p><ul><li>Apply WCAG</li><li>Design usable interfaces</li></ul>",
+    "primary_category": {
+      "title": "Design"
+    },
+    "primary_subcategory": {
+      "title": "User Experience Design"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/web-accessibility-and-ux-fundamentals/"
+  },
+  {
+    "id": 147,
+    "title": "Application Security for .NET Developers",
+    "headline": "Mitigate OWASP Top 10",
+    "description": "<p>Application Security for .NET Developers is a intermediate-level course covering Secure Coding, OWASP Top 10 and ASP.NET Core. Recommended for .NET Developer, Senior .NET Developer, Security Engineer.</p><ul><li>Mitigate OWASP Top 10</li><li>Implement OAuth2/OIDC</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "Network & Security"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/application-security-for-net-developers/"
+  },
+  {
+    "id": 148,
+    "title": "Microsoft Security Fundamentals SC-900 Exam Prep",
+    "headline": "Understand zero trust and prepare for SC-900",
+    "description": "<p>Microsoft Security Fundamentals SC-900 Exam Prep is a beginner-level course covering Security Concepts, Azure Identity and Compliance. Recommended for Security Engineer, Cloud Engineer, Business Analyst. Prepares you for the SC-900 certification exam.</p><ul><li>Understand zero trust</li><li>Pass SC-900</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/microsoft-security-fundamentals-sc-900-exam-prep/"
+  },
+  {
+    "id": 149,
+    "title": "CompTIA Security+ SY0-701 Prep",
+    "headline": "Identify threats and prepare for CompTIA Security+",
+    "description": "<p>CompTIA Security+ SY0-701 Prep is a intermediate-level course covering Network Security, Threat Management, Cryptography and Risk Management. Recommended for Security Engineer. Prepares you for the CompTIA Security+ certification exam.</p><ul><li>Identify threats</li><li>Pass SY0-701</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/comptia-security-sy0-701-prep/"
+  },
+  {
+    "id": 150,
+    "title": "Ethical Hacking and Penetration Testing",
+    "headline": "Run pen tests",
+    "description": "<p>Ethical Hacking and Penetration Testing is a advanced-level course covering Penetration Testing, Vulnerability Assessment and Kali Linux. Recommended for Security Engineer.</p><ul><li>Run pen tests</li><li>Write findings reports</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "Network & Security"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/ethical-hacking-and-penetration-testing/"
+  },
+  {
+    "id": 151,
+    "title": "Selenium and Playwright Test Automation",
+    "headline": "Automate UI tests",
+    "description": "<p>Selenium and Playwright Test Automation is a intermediate-level course covering Test Automation, Selenium, Playwright and C#. Recommended for QA Engineer.</p><ul><li>Automate UI tests</li><li>Integrate in CI</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Testing"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/selenium-and-playwright-test-automation/"
+  },
+  {
+    "id": 152,
+    "title": "API Testing with Postman and RestAssured",
+    "headline": "Write API test suites",
+    "description": "<p>API Testing with Postman and RestAssured is a beginner-level course covering API Testing, Postman and REST API. Recommended for QA Engineer.</p><ul><li>Write API test suites</li><li>Automate regression tests</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Testing"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/api-testing-with-postman-and-restassured/"
+  },
+  {
+    "id": 153,
+    "title": "ISTQB Foundation Level Exam Prep",
+    "headline": "Understand test techniques and prepare for ISTQB CTFL",
+    "description": "<p>ISTQB Foundation Level Exam Prep is a beginner-level course covering Testing Fundamentals and Test Design. Recommended for QA Engineer, Business Analyst. Prepares you for the ISTQB CTFL certification exam.</p><ul><li>Understand test techniques</li><li>Pass ISTQB CTFL</li></ul>",
+    "primary_category": {
+      "title": "IT & Software"
+    },
+    "primary_subcategory": {
+      "title": "IT Certifications"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/istqb-foundation-level-exam-prep/"
+  },
+  {
+    "id": 154,
+    "title": "Agile with Scrum and PSM I Exam Prep",
+    "headline": "Run Scrum ceremonies and prepare for PSM I",
+    "description": "<p>Agile with Scrum and PSM I Exam Prep is a beginner-level course covering Scrum, Agile and Sprint Planning. Recommended for Engineering Manager, Product Owner, Business Analyst, .NET Developer. Prepares you for the PSM I certification exam.</p><ul><li>Run Scrum ceremonies</li><li>Pass PSM I</li></ul>",
+    "primary_category": {
+      "title": "Business"
+    },
+    "primary_subcategory": {
+      "title": "Agile & Scrum"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/agile-with-scrum-and-psm-i-exam-prep/"
+  },
+  {
+    "id": 155,
+    "title": "PMP Certification Exam Prep",
+    "headline": "Apply PMBOK processes and prepare for PMP",
+    "description": "<p>PMP Certification Exam Prep is a intermediate-level course covering Project Management, Risk Management and Stakeholder Management. Recommended for Engineering Manager. Prepares you for the PMP certification exam.</p><ul><li>Apply PMBOK processes</li><li>Pass PMP</li></ul>",
+    "primary_category": {
+      "title": "Business"
+    },
+    "primary_subcategory": {
+      "title": "Project Management"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/pmp-certification-exam-prep/"
+  },
+  {
+    "id": 156,
+    "title": "Engineering Management: Leading Technical Teams",
+    "headline": "Run 1:1s",
+    "description": "<p>Engineering Management: Leading Technical Teams is a intermediate-level course covering Leadership, Team Management, Performance Reviews and Delegation. Recommended for Engineering Manager, Senior .NET Developer.</p><ul><li>Run 1:1s</li><li>Grow engineers</li><li>Manage delivery</li></ul>",
+    "primary_category": {
+      "title": "Business"
+    },
+    "primary_subcategory": {
+      "title": "Management"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/engineering-management-leading-technical-teams/"
+  },
+  {
+    "id": 157,
+    "title": "Product Owner: Backlog and Roadmap Mastery",
+    "headline": "Write user stories and prepare for PSPO I",
+    "description": "<p>Product Owner: Backlog and Roadmap Mastery is a intermediate-level course covering Product Ownership, Backlog Management and Roadmapping. Recommended for Product Owner. Prepares you for the PSPO I certification exam.</p><ul><li>Write user stories</li><li>Prioritize with value models</li></ul>",
+    "primary_category": {
+      "title": "Business"
+    },
+    "primary_subcategory": {
+      "title": "Agile & Scrum"
+    },
+    "instructional_level": "Intermediate",
+    "url": "https://example.udemy.com/course/product-owner-backlog-and-roadmap-mastery/"
+  },
+  {
+    "id": 158,
+    "title": "Business Analysis Fundamentals: Requirements to Delivery",
+    "headline": "Elicit requirements and prepare for CBAP (Foundation)",
+    "description": "<p>Business Analysis Fundamentals: Requirements to Delivery is a beginner-level course covering Requirements Gathering, User Stories and BPMN. Recommended for Business Analyst. Prepares you for the CBAP (Foundation) certification exam.</p><ul><li>Elicit requirements</li><li>Model processes</li></ul>",
+    "primary_category": {
+      "title": "Business"
+    },
+    "primary_subcategory": {
+      "title": "Business Analysis"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/business-analysis-fundamentals-requirements-to-delivery/"
+  },
+  {
+    "id": 159,
+    "title": "Effective Communication for Technical Professionals",
+    "headline": "Write clear docs",
+    "description": "<p>Effective Communication for Technical Professionals is a beginner-level course covering Communication and Presentation Skills. Recommended for Junior .NET Developer, .NET Developer, Engineering Manager.</p><ul><li>Write clear docs</li><li>Present to stakeholders</li></ul>",
+    "primary_category": {
+      "title": "Personal Development"
+    },
+    "primary_subcategory": {
+      "title": "Communication Skills"
+    },
+    "instructional_level": "Beginner",
+    "url": "https://example.udemy.com/course/effective-communication-for-technical-professionals/"
+  },
+  {
+    "id": 160,
+    "title": "System Design Interview and Architecture Masterclass",
+    "headline": "Design for scale",
+    "description": "<p>System Design Interview and Architecture Masterclass is a advanced-level course covering System Design, Scalability, Caching and Distributed Systems. Recommended for Senior .NET Developer, Solution Architect.</p><ul><li>Design for scale</li><li>Choose data stores and caches</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Architecture"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/system-design-interview-and-architecture-masterclass/"
+  },
+  {
+    "id": 161,
+    "title": "Event-Driven Architecture with Kafka",
+    "headline": "Design event streams",
+    "description": "<p>Event-Driven Architecture with Kafka is a advanced-level course covering Kafka, Event-Driven Architecture and Messaging. Recommended for Senior .NET Developer, Solution Architect, Data Engineer.</p><ul><li>Design event streams</li><li>Handle exactly-once semantics</li></ul>",
+    "primary_category": {
+      "title": "Development"
+    },
+    "primary_subcategory": {
+      "title": "Software Architecture"
+    },
+    "instructional_level": "Advanced",
+    "url": "https://example.udemy.com/course/event-driven-architecture-with-kafka/"
   }
 ]

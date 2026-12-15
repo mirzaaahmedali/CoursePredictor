@@ -2,7 +2,8 @@
 
     python tools/mock_api.py        listens on http://localhost:8000
 
-POST /SearchEmployee   {"name": "Aditya"}      -> [ { "Basic Information": ..., "Tech Skills": ..., "Courses": ... } ]
+GET /employees/search?name=Aditya              -> [ { "Basic Information": ..., "Tech Skills": ..., "Courses": ... } ]
+POST /courses/predict {"queries": ["SQL"]}    -> scored course matches
 POST /PredictCourses   ["SQL", "python"]       -> ["abc", "xyz", ...]
 """
 from flask import Flask, jsonify, request
@@ -63,6 +64,12 @@ def search_employee():
     return jsonify([e for e in EMPLOYEES if name in e["Basic Information"]["Name"].lower()])
 
 
+@app.get("/employees/search")
+def search_employees():
+    name = request.args.get("name", "").lower()
+    return jsonify([e for e in EMPLOYEES if name in e["Basic Information"]["Name"].lower()])
+
+
 @app.post("/PredictCourses")
 def predict_courses():
     skills = request.get_json(silent=True) or []
@@ -72,6 +79,27 @@ def predict_courses():
             if c not in out:
                 out.append(c)
     return jsonify(out)
+
+
+@app.post("/courses/predict")
+def predict_course_matches():
+    payload = request.get_json(silent=True)
+    queries = payload.get("queries") if isinstance(payload, dict) else None
+    if not isinstance(queries, list) or not queries:
+        return jsonify({"detail": "queries must be a non-empty list"}), 422
+
+    matches = []
+    seen = set()
+    for query in queries:
+        for index, title in enumerate(COURSES.get(str(query).lower(), [])):
+            if title not in seen:
+                seen.add(title)
+                matches.append({
+                    "score": round(0.95 - index * 0.05, 3),
+                    "title": title,
+                    "level": "Intermediate",
+                })
+    return jsonify(matches)
 
 
 if __name__ == "__main__":

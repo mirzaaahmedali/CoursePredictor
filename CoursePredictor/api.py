@@ -36,7 +36,17 @@ class EmployeeProfile(BaseModel):
     courses: list[str] = Field(alias="Courses")
 
 
-app = FastAPI(title="Employee Data API")
+class CoursePredictionRequest(BaseModel):
+    queries: list[str] = Field(min_length=1)
+
+
+class CourseRecommendation(BaseModel):
+    score: float
+    title: str
+    level: str
+
+
+app = FastAPI(title="Employee and Course API")
 
 
 def load_employee_profiles(name: str | None = None) -> list[EmployeeProfile]:
@@ -135,3 +145,10 @@ def search_employee_profiles(
             detail="Name must contain at least one non-whitespace character.",
         )
     return load_employee_profiles(name)
+
+
+@app.post("/courses/predict", response_model=list[CourseRecommendation])
+def predict_courses(request: CoursePredictionRequest) -> list[CourseRecommendation]:
+    from Embeding import GetCoursePredictions
+
+    return GetCoursePredictions(request.queries)

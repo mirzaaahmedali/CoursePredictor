@@ -3,10 +3,10 @@
 One page. Search an employee by name; each result shows the employee's details and, underneath,
 the **courses predicted from that employee's tech skills**.
 
-It calls your existing API:
+It calls your API:
 
-- `POST SearchEmployee` with `{"name": "Aditya"}` -> list of employees (basic info, tech skills, courses)
-- `POST PredictCourses` with `["SQL", "python"]` -> list of courses (sent once per employee, with that employee's skills)
+- `GET /employees/search?name=Aditya` -> list of employees (basic info, tech skills, courses)
+- `POST /courses/predict` with `{"queries": ["SQL", "python"]}` -> scored course matches
 
 The browser talks only to this app. This app calls your API from the server, so you do not need to configure CORS.
 
@@ -30,8 +30,8 @@ No API yet? Run the stand-in first (second terminal): `python tools/mock_api.py`
 1. The search result is drawn immediately.
 2. The app finds the employee's tech skills in the result (a field named like "Tech Skills", "Technical Skills" or
    "Skills"; "Soft Skills" is ignored). Each employee with tech skills gets a **Predict Course** button.
-3. Clicking the button asks `/courses?skill=SQL&skill=Python` in the background. The server sends those skills to
-   `PredictCourses` and displays the returned courses in that employee's card.
+3. Clicking the button asks `/courses?skill=SQL&skill=Python` in the background. The server sends those skills as
+   `{"queries": ["SQL", "Python"]}` to `/courses/predict` and displays the returned matches in that employee's card.
 
 No course predictions run until a button is clicked. If the API is down, only that card's prediction area shows the
 error.
@@ -41,8 +41,8 @@ error.
 | Variable | Default | Meaning |
 |---|---|---|
 | `API_BASE_URL` | `http://localhost:8000` | where your API runs |
-| `SEARCH_ENDPOINT` | `SearchEmployee` | path of the search endpoint |
-| `PREDICT_ENDPOINT` | `PredictCourses` | path of the predict endpoint |
+| `SEARCH_ENDPOINT` | `employees/search` | path of the search endpoint |
+| `PREDICT_ENDPOINT` | `courses/predict` | path of the predict endpoint |
 | `TECH_SKILLS_KEY` | empty (auto-detect) | exact name of the field holding tech skills, if detection picks the wrong one |
 | `API_KEY`, `API_KEY_HEADER` | empty, `Authorization` | only if your API needs a key, e.g. `API_KEY="Bearer abc"` |
 | `API_TIMEOUT` | `30` | seconds to wait for the API |

@@ -2,8 +2,8 @@
 import os
 
 API_BASE_URL = os.getenv("API_BASE_URL", "http://localhost:8000")   # where your API runs
-SEARCH_ENDPOINT = os.getenv("SEARCH_ENDPOINT", "SearchEmployee")
-PREDICT_ENDPOINT = os.getenv("PREDICT_ENDPOINT", "PredictCourses")
+SEARCH_ENDPOINT = os.getenv("SEARCH_ENDPOINT", "employees/search")
+PREDICT_ENDPOINT = os.getenv("PREDICT_ENDPOINT", "courses/predict")
 
 # Only if your API needs a key or token. The value is sent as-is, e.g. API_KEY="Bearer abc123".
 API_KEY = os.getenv("API_KEY", "")
